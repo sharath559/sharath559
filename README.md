@@ -5,61 +5,24 @@
 </picture>
 
 <p align="center">
-  <a href="#florida-blue--enterprise-impact">Featured achievement</a> &nbsp; / &nbsp;
+  <a href="#professional-appreciation">Appreciation</a> &nbsp; / &nbsp;
   <a href="#selected-work">Selected work</a> &nbsp; / &nbsp;
   <a href="#engineering-toolkit">Engineering toolkit</a> &nbsp; / &nbsp;
   <a href="#credentials--recognition">Credentials &amp; recognition</a> &nbsp; / &nbsp;
   <a href="mailto:sharathy59@gmail.com">Get in touch</a>
 </p>
 
-<a id="florida-blue--enterprise-impact"></a>
+<a id="professional-appreciation"></a>
 
-## Featured achievement · Florida Blue Provider Portal
+## Professional appreciation
 
-**Provider Portal / Medicare Provider Platform · 2018–2019**
-
-<a href="https://raw.githubusercontent.com/sharath559/sharath559/main/assets/florida-blue/provider-portal-launch-announcement-2019.jpg"><img src="https://raw.githubusercontent.com/sharath559/sharath559/main/assets/florida-blue/provider-portal-launch-announcement-2019.jpg" width="100%" alt="Original 2019 Florida Blue Provider Portal launch announcement, including our team photographs, the consolidated provider application, Precision Health Management, and Care Team features"></a>
-
-*Our Provider Portal launch announcement, featuring the team I worked with and the platform we delivered.*
-
-**[Open the complete announcement at original size](https://raw.githubusercontent.com/sharath559/sharath559/main/assets/florida-blue/provider-portal-launch-announcement-2019.jpg)**
-
-### 4 portals. 10–12 screens. One consolidated provider experience.
-
-I contributed to **Florida Blue's Provider Portal modernization**, a major organizational achievement during 2018–2019. The initiative brought together information and workflows for **Florida Blue Commercial, Florida Blue Medicare, and Truli for Health**, helping providers spend less time navigating disconnected applications and find the information needed for patient care.
-
-| Before the Provider Portal | What the team delivered |
-| :--- | :--- |
-| Patient lookup across **4 separate portals and 10–12 screens** | Relevant patient information consolidated into **one screen** |
-| **Dozens of clicks** to locate information | A unified view with integrated search and filtering |
-| Clinical, provider-performance, and financial information spread across systems | A consolidated portal connecting those areas with end-to-end workflows |
-
-The historical launch announcement describes **Commercial going live in March 2019** and **Medicare launching October 1, 2019**.
-
-### What made the platform valuable
-
-- **A consolidated provider workspace.** Brought population-health data, clinical and actionable insights, provider performance, financial information, and related workflows into one portal.
-- **Commercial and Medicare views.** Let providers choose the relevant business view and access rosters, patient/client information, and finances, with integrated smart search and filtering.
-- **Precision Health Management (PHM).** Helped Medicare members aged 65 and older stay on track with health checkpoints. Overdue care, such as a diabetes exam, could create portal tasks for both the member and provider to support outreach and appointment scheduling.
-- **Care Team support.** Enabled family members, friends, providers, specialists, and other designated supporters to help members manage care, including scheduling appointments and viewing tasks on their behalf. This supported members who needed help using online health tools.
-
-### My contribution and recognition
-
-- **Legacy modernization.** Helped bring fragmented legacy application workflows into a consolidated Florida Blue application.
-- **SAML single sign-on from Availity.** Worked on the federated access flow so providers could enter the Florida Blue application through their existing sign-in.
-- **Florida Blue Medicare recognition.** Received a **Certificate of Appreciation on September 30, 2019**, for outstanding and lasting contribution to the **Medicare Provider Platform (MyCare Community)**.
-
-The capabilities above describe the **team's platform**; my contribution is identified separately here. The workflow comparison and product details come from the historical Provider Portal launch announcement.
-
-**Business scale at the time:** Florida Blue reported **more than 5 million members statewide in July 2019**. This is the insurer's membership context; portal-specific adoption and measured financial savings are not documented. [Dated company source](https://www.floridablue.com/newsroom/Florida-Blue-Medicare-contract-with-The-Villages).
-
-[Read the full project story](https://github.com/sharath559/sharath559/blob/main/docs/florida-blue-provider-platform.md)
+Grateful to have received a Certificate of Appreciation from Florida Blue in 2019. I value the colleagues, teamwork, and learning that shaped my professional growth.
 
 ## Software that earns trust.
 
 I'm **Sharath Chandra**, a Senior Software Engineer with **10+ years of experience** building enterprise applications across healthcare, transportation, and business platforms.
 
-My healthcare experience includes **working on the Florida Blue Provider Platform**, modernizing legacy workflows and integrating SAML single sign-on. My focus is **backend software engineering**: Java, Spring Boot, secure APIs, and dependable data flows. I also work across React and mobile interfaces. I'm expanding into **Claude integrations and agentic AI**, applying the same attention to data contracts, testability, and failure behavior.
+My focus is **backend software engineering**: Java, Spring Boot, secure APIs, and dependable data flows. I also work across React and mobile interfaces. I'm expanding into **Claude integrations and agentic AI**, applying the same attention to data contracts, testability, and failure behavior.
 
 <p>
   <a href="https://www.credly.com/badges/1eea3cda-c4cd-4c00-8aba-780c43594aa7/linked_in_profile"><img src="assets/claude-certification.svg" height="32" alt="Claude Certified Developer - Foundations. Verify the Anthropic credential on Credly."></a>
@@ -71,7 +34,7 @@ My healthcare experience includes **working on the Florida Blue Provider Platfor
 
 ## Selected work
 
-Recent independent projects, separate from my 2018–2019 Florida Blue work.
+Recent independent portfolio projects.
 
 ### [TalentScout](https://github.com/sharath559/talentscout) · Evidence for human reviewers
 
@@ -136,16 +99,6 @@ These are learning interests. My demonstrated mobile work uses React Native; my 
 - **Design for reality.** Account for unreliable networks, incomplete inputs, cost, and operational limits.
 
 ## Credentials & recognition
-
-### Florida Blue Medicare · Certificate of Appreciation
-
-**Awarded to Sharath Chandra Yakara · September 30, 2019**
-
-Recognized for outstanding and lasting contribution to the **FloridaBlue Medicare Provider Platform (MyCare Community)**.
-
-<a href="https://raw.githubusercontent.com/sharath559/sharath559/main/assets/florida-blue/certificate-of-appreciation-2019.png"><img src="https://raw.githubusercontent.com/sharath559/sharath559/main/assets/florida-blue/certificate-of-appreciation-2019.png" width="100%" alt="Full-size Florida Blue Medicare Certificate of Appreciation presented to Sharath Chandra Yakara on September 30, 2019 for contribution to the Medicare Provider Platform"></a>
-
-**[Enlarge certificate image](https://raw.githubusercontent.com/sharath559/sharath559/main/assets/florida-blue/certificate-of-appreciation-2019.png)** &nbsp;·&nbsp; **[Open original PDF](https://github.com/sharath559/sharath559/blob/main/assets/florida-blue/certificate-of-appreciation-2019.pdf)**
 
 ### Recent AI credentials
 
