@@ -1,11 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Sharath Chandra — Senior Software Engineer. Enterprise software. Built for people.">
+  <img src="assets/header-light.svg" width="100%" alt="Sharath Chandra — Senior Software Engineer. React and mobile app development.">
 </picture>
 
 <p align="center">
   <a href="#professional-appreciation">Appreciation</a> &nbsp; / &nbsp;
+  <a href="#beyond-the-abstraction">Engineering atlas</a> &nbsp; / &nbsp;
   <a href="#selected-work">Selected work</a> &nbsp; / &nbsp;
   <a href="#engineering-toolkit">Engineering toolkit</a> &nbsp; / &nbsp;
   <a href="#credentials--recognition">Credentials &amp; recognition</a> &nbsp; / &nbsp;
@@ -22,7 +23,7 @@ Grateful to have received a Certificate of Appreciation from Florida Blue in 201
 
 I'm **Sharath Chandra**, a Senior Software Engineer with **10+ years of experience** building enterprise applications across healthcare, transportation, and business platforms.
 
-My focus is **backend software engineering**: Java, Spring Boot, secure APIs, and dependable data flows. I also work across React and mobile interfaces. I'm expanding into **Claude integrations and agentic AI**, applying the same attention to data contracts, testability, and failure behavior.
+Most of my hands-on work has been in **React and mobile app development**, including React Native. I’ve also worked with **Java, Spring Boot, and APIs**, and I’m continuing to deepen my backend skills.
 
 <p>
   <a href="https://www.credly.com/badges/1eea3cda-c4cd-4c00-8aba-780c43594aa7/linked_in_profile"><img src="assets/claude-certification.svg" height="32" alt="Claude Certified Developer - Foundations. Verify the Anthropic credential on Credly."></a>
@@ -31,6 +32,26 @@ My focus is **backend software engineering**: Java, Spring Boot, secure APIs, an
   &nbsp;
   <a href="https://github.com/sharath559/talentscout/actions/workflows/ci.yml"><img src="https://github.com/sharath559/talentscout/actions/workflows/ci.yml/badge.svg" alt="TalentScout Python checks"></a>
 </p>
+
+<!-- atlas:start -->
+## Beyond the Abstraction
+
+*A Living Engineering Atlas*
+
+I work through one engineering question at a time and use small experiments to refine my explanations.
+
+**Understand · Build · Break · Measure · Reflect**
+
+**The starting point** · React and frontend engineering
+
+**Planned investigation** — What happens between calling a React state setter and seeing a change on screen?
+
+**Next** — Which observable events distinguish render, commit, and browser paint?
+
+Hardware → Runtimes → Applications → Distributed systems → Intelligent systems
+
+[Explore the atlas and upcoming investigations](https://github.com/sharath559/engineering-from-first-principles)
+<!-- atlas:end -->
 
 ## Selected work
 
@@ -74,10 +95,10 @@ Recent independent portfolio projects.
 
 | Area | Tools and practice |
 | :--- | :--- |
+| **Web & mobile** | React, TypeScript, React Native, Expo, interface design |
 | **Backend & APIs** | Java, Spring Boot, Spring Security, Python, Node.js, REST |
 | **Data & identity** | PostgreSQL, Oracle, MongoDB, SQLite, Supabase, role-based access, SAML SSO |
 | **Delivery & operations** | GitHub Actions, Jenkins, Docker, AWS, Google Cloud, logging and monitoring |
-| **Web & mobile** | React, TypeScript, React Native, Expo, interface design |
 | **Growing in AI** | Claude Messages API, structured outputs, agent workflows, evaluation, human review |
 
 ## Apple ecosystem · Learning focus
@@ -130,7 +151,7 @@ These are learning interests. My demonstrated mobile work uses React Native; my 
 
 ## Let's build something useful.
 
-Open to **backend and senior software engineering** opportunities. Especially interested in API platforms, reliable services, and teams bringing AI capabilities into useful products.
+Open to **senior software engineering roles** with a focus on **React, frontend systems, or mobile applications**. I enjoy working across the API boundary to make those applications reliable.
 
 **[Email me](mailto:sharathy59@gmail.com)** &nbsp; / &nbsp; **[Explore my repositories](https://github.com/sharath559?tab=repositories)** &nbsp; / &nbsp; **[Kaggle](https://www.kaggle.com/sharath559)**
 
